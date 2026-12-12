@@ -19,3 +19,41 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+# 1. Clone the repository
+git clone https://github.com/fadi194/EchoStation.git
+cd EchoStation
+
+# 2. Create and activate an isolated environment (Python example)
+python -m venv .venv
+# Windows (PowerShell):
+.venv\Scripts\Activate.ps1
+# macOS / Linux:
+source .venv/bin/activate
+
+# 3. Install dependencies
+pip install -r requirements.txt
+
+# 4. Configure environment variables (if needed)
+cp .env.example .env
+# EchoStation
+
+[One-sentence summary of what EchoStation does and who it is for.]
+
+## Features
+
+- **[Feature 1]:** [What it does and why it matters.]
+- **[Feature 2]:** [What it does and why it matters.]
+- **[Feature 3]:** [What it does and why it matters.]
+
+## Project Structure
+
+```text
+EchoStation/
+├── src/              # Application and core processing logic
+├── tests/            # Unit and integration tests
+├── .env.example      # Sample environment configuration
+└── requirements.txt  # Project dependencies
+git clone [https://github.com/fadi194/EchoStation.git](https://github.com/fadi194/EchoStation.git)
+cd EchoStation
+# Create environment, install dependencies, and copy .env.example to .env
+[start command, e.g., python -m src.main]
